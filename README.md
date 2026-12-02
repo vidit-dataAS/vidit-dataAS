@@ -4,7 +4,7 @@
 
 ![Tech stack](./assets/stack.svg?v=2)
 
-![ID card and key highlights](./assets/id-dashboard.svg?v=2)
+![ID card and key highlights](./assets/id-dashboard.svg?v=3)
 
 ## Featured projects
 
